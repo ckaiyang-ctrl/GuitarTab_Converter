@@ -1,0 +1,12 @@
+# Core dependencies
+Pillow>=10.0.0
+
+# Vision LLM providers (install one or both)
+anthropic>=0.39.0       # For Claude vision mode (default)
+# openai>=1.0.0         # For GPT-4o vision mode (optional)
+
+# PDF support (optional)
+PyMuPDF>=1.24.0         # pip install PyMuPDF
+
+# OCR fallback (optional - for --mode ocr)
+# pytesseract>=0.3.10   # Also requires Tesseract binary installed
